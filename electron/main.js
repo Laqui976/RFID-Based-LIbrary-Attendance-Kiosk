@@ -9,6 +9,8 @@ const __dirname = path.dirname(__filename);
 function createWindow () {
     const { width, height } = screen.getPrimaryDisplay().workAreaSize; //automatically extract device screen size
     const win = new BrowserWindow({
+      //fullscreen: true,
+      //kiosk: true,
         width,
         height,
          webPreferences: {
