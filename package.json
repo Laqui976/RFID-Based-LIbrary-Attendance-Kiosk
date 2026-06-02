@@ -2,8 +2,10 @@
   "name": "rfid-attendace-kiosk",
   "private": true,
   "version": "0.0.0",
+   "main": "electron/main.js",
   "type": "module",
-  "scripts": {
+  "scripts": { 
+    "start": "electron .",
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
